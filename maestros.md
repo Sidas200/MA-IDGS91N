@@ -1,7 +1,7 @@
 Blanca Chavarria
-Milton 
+Milton Antonio
 Ivonne Siqueiros
-Cesar Medina
+Cesar Joaquin
 Rita Cid
-Jorge Campos
+Jorge Andres
 Marco Orozco
