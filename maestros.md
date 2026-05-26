@@ -1,5 +1,5 @@
 Blanca Chavarria
-Milton Batres
+Milton 
 Ivonne Siqueiros
 Jorge Campos
 Marco Orozco
