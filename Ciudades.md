@@ -2,3 +2,5 @@ Chihuahua
 Aguascalientes
 Tlaxcala
 Dubai
+Monterrey
+Guadalajara
