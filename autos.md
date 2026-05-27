@@ -1,5 +1,5 @@
 Nissan
 Honda
 Mazda
-Mitsubishi
-Toyota
+Mitsubishi Motors
+Toyota Lexus 
