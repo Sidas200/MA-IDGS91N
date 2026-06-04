@@ -13,3 +13,6 @@ MG
 AMG mercedes
 Audi Sline
 BMW M
+Ferrari
+Laborgini
+Macerati
